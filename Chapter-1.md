@@ -88,3 +88,7 @@ Two internal signals are declared in this program:
 ```vhdl
  signal pO , pl : std-logic;
 ```
+The main description, encompassed between **begin** and **end**, contains three concurrent statements. Unlike a program in C language, in which the statements are executed sequentially, concurrent statements are like circuit parts that operate in parallel. The signal on the left-hand side of a statement can be considered as the output of that part, and the expression specifies the circuit function and corresponding input signals. For example, consider the statement.
+```vhdl
+ eq <= pO or pl;
+```
