@@ -30,6 +30,8 @@ end Switches_LEDs;
 # What is the Architecture
 An architecture is a description of the inner design operation and it must be assigned to an entity. **The architecture can be assigned to one entity only but one entity may be assigned to a number of architectures.** The architecture basically describes how/what is the circuit going to behave. 
 
+![4](https://user-images.githubusercontent.com/13907836/40759986-73af6b48-6449-11e8-85cc-07f391eef3f4.png)
+
 ![3](https://user-images.githubusercontent.com/13907836/40758495-775b9534-6442-11e8-847d-84f12fd0fbfb.png)
 
 In this case, the Architecture is **Circuit X**
