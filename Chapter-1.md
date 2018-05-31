@@ -85,3 +85,6 @@ begin
 end architecture_name;
 ```
 Two internal signals are declared in this program:
+```vhdl
+ signal pO , pl : std-logic;
+```
