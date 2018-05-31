@@ -59,4 +59,4 @@ Three of the values,’0’,’1’ and ’Z’ , which stand for logical 0,logi
 
 Two values, ’U’ and ’X’ , which stand for “uninitialized” and “unknown” (e.g., when signals with ’ 0’ and ’1’ values are tied together), may be encountered in simulation.
 
-The other four values, ’-’ , ’H’ , ’L’ , and ’W’, are not used in this book.
+The other four values, ’-’ , ’H’ , ’L’ , and ’W’, are not used in the book I am reading.
