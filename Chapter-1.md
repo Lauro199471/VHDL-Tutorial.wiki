@@ -71,3 +71,17 @@ a : in std-logic-vector ( 7 downto 0 );
 Several logical operators, including not, and, or, and xor, are defined over the **std-logic-vector** and **std-logic** data type
 
 ## Signal
+The architecture body may include an optional declaration section, which specifies constants, internal signals, and so on.
+```vhdl
+architecture sop-arch of eql is
+    signal pO, pl : std-logic;
+begin
+  --sum of two product terms
+  eq <= pO or pl;
+  
+   -- product terms
+   pO <= ( not i0 ) and ( not il );
+   pl <= i0 and il;
+end sop-arch;
+```
+Two internal signals are declared in this program:
