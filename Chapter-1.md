@@ -101,3 +101,20 @@ simple circuit
 ![2](https://user-images.githubusercontent.com/13907836/40811023-85779fee-64e4-11e8-853b-734efd8871d0.png)
 
 #### And_gate.vhdl
+library ieee;
+use ieee.std_logic_1164.all;
+
+entity And_gate is
+	port 
+	(
+		in1 : in  std_logic;
+		in2 : in  std_logic;
+
+		ou1 : out std_logic
+	);
+end And_gate;
+
+architecture Circuit of And_gate is
+begin
+	ou1 <= in1 and in2;
+end Circuit;
