@@ -106,17 +106,16 @@ library ieee;
 use ieee.std_logic_1164.all;
 
 entity And_gate is
-	port 
-	(
-		in1 : in  std_logic;
-		in2 : in  std_logic;
-
-		ou1 : out std_logic
-	);
+  port (
+   in1 : in  std_logic;
+   in2 : in  std_logic;
+          
+   ou1 : out std_logic
+  );
 end And_gate;
 
 architecture Circuit of And_gate is
 begin
-	ou1 <= in1 and in2;
+   ou1 <= in1 and in2;
 end Circuit;
 ```
