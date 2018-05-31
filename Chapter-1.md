@@ -50,3 +50,13 @@ begin
    LED_1 <= switch_1;
 end Switches_Architecture; 
 ```
+
+# Data type and operators
+## std-logic type
+The std-logic type is defined in the **std-logic-1164** package and consists of nine values
+
+Three of the values,’0’,’1’ and ’Z’ , which stand for logical 0,logical 1, and high impedance, can be synthesized
+
+Two values, ’U’ and ’X’ , which stand for “uninitialized” and “unknown” (e.g., when signals with ’ 0’ and ’1’ values are tied together), may be encountered in simulation.
+
+The other four values, ’-’ , ’H’ , ’L’ , and ’W’, are not used in this book.
