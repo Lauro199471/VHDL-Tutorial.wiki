@@ -42,10 +42,9 @@ end architecture architecture_name;
 ```
 ## Example Code Circuit Above
 ```vhdl
-entity Switches_LEDs is
- port( switch_0 : in  STD_Logic;
-       switch_1 : in  STD_Logic;
-       LED_0    : out STD_Logic;
-       LED_1    : out STD_Logic);
-end Switches_LEDs; 
+architecture Behavioral of Switches_LEDs is
+begin
+   LED_0 <= switch_0;
+   LED_1 <= switch_1;
+end architecture architecture_name; 
 ```
