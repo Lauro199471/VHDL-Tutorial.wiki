@@ -5,5 +5,6 @@
 ## Software
 We are going to be using Ubuntu 18.04 for the Operating System
 ### GHDL
-
+This is the VHDL compiler and simulator
 ### GTKWave
+Waveform Viewer
