@@ -17,6 +17,16 @@ entity entity_name is
       signal_name(s): mode signal_type);
 end entity entity_name; 
 ```
+## Example Code Circuit Above
+```vhdl
+entity Switches_LEDs is
+ port( switch_0 : in  STD_Logic;
+       switch_1 : in  STD_Logic;
+       LED_0    : out STD_Logic;
+       LED_1    : out STD_Logic);
+end Switches_LEDs; 
+```
+
 # What is the Architecture
 An architecture is a description of the inner design operation and it must be assigned to an entity. **The architecture can be assigned to one entity only but one entity may be assigned to a number of architectures.** The architecture basically describes how/what is the circuit going to behave. 
 
