@@ -66,3 +66,8 @@ A signal in a digital circuit frequently contains multiple bits. The std-logic-v
 ```vhdl
 a : in std-logic-vector ( 7 downto 0 );
 ```
+
+## Logical operators
+Several logical operators, including not, and, or, and xor, are defined over the **std-logic-vector** and **std-logic** data type
+
+## Signal
