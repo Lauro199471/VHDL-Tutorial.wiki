@@ -60,3 +60,9 @@ Three of the values,’0’,’1’ and ’Z’ , which stand for logical 0,logi
 Two values, ’U’ and ’X’ , which stand for “uninitialized” and “unknown” (e.g., when signals with ’ 0’ and ’1’ values are tied together), may be encountered in simulation.
 
 The other four values, ’-’ , ’H’ , ’L’ , and ’W’, are not used in the book I am reading.
+
+## Vectors
+A signal in a digital circuit frequently contains multiple bits. The std-logic-vector data type, which is defined as an array with elements of std-logic, can be used for this purpose. For example, let a be an 8-bit input port. It can be declared as
+```vhdl
+a : in std-logic-vector ( 7 downto 0 );
+```
