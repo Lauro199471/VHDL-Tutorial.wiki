@@ -42,9 +42,9 @@ end architecture architecture_name;
 ```
 ## Example Code Circuit Above
 ```vhdl
-architecture Behavioral of Switches_LEDs is
+architecture Switches_Architecture of Switches_LEDs is
 begin
    LED_0 <= switch_0;
    LED_1 <= switch_1;
-end Behavioral; 
+end Switches_Architecture; 
 ```
