@@ -46,5 +46,5 @@ architecture Behavioral of Switches_LEDs is
 begin
    LED_0 <= switch_0;
    LED_1 <= switch_1;
-end architecture architecture_name; 
+end Behavioral; 
 ```
