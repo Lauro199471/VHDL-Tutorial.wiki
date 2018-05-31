@@ -92,3 +92,12 @@ The main description, encompassed between **begin** and **end**, contains three 
 ```vhdl
  eq <= pO or pl;
 ```
+## STRUCTURAL DESCRIPTION
+VHDL provides a mechanism, known as component instantiation, to perform this task. This type of code is called
+structural description.
+### Example
+simple circuit 
+
+![2](https://user-images.githubusercontent.com/13907836/40811023-85779fee-64e4-11e8-853b-734efd8871d0.png)
+
+#### And_gate.vhdl
