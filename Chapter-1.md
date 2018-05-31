@@ -101,6 +101,7 @@ simple circuit
 ![2](https://user-images.githubusercontent.com/13907836/40811023-85779fee-64e4-11e8-853b-734efd8871d0.png)
 
 #### And_gate.vhdl
+```vhdl
 library ieee;
 use ieee.std_logic_1164.all;
 
@@ -118,3 +119,4 @@ architecture Circuit of And_gate is
 begin
 	ou1 <= in1 and in2;
 end Circuit;
+```
