@@ -73,7 +73,7 @@ Several logical operators, including not, and, or, and xor, are defined over the
 ## Signal
 The architecture body may include an optional declaration section, which specifies constants, internal signals, and so on.
 ```vhdl
-architecture sop-arch of eql is
+architecture architecture_name of entity_name is
     signal pO, pl : std-logic;
 begin
   --sum of two product terms
@@ -82,6 +82,6 @@ begin
    -- product terms
    pO <= ( not i0 ) and ( not il );
    pl <= i0 and il;
-end sop-arch;
+end architecture_name;
 ```
 Two internal signals are declared in this program:
