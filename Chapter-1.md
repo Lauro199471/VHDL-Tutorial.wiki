@@ -1,7 +1,25 @@
 ![vhdl_logo](https://user-images.githubusercontent.com/13907836/40757552-f59bc41e-643d-11e8-8050-4c7901d4c3bb.jpg)
 
-# What is an Entity
+**VHDL models** consist of two major parts: 
+1) Entity Declaration - defines the I/O of the model 
+2) Architectural body – describes the operation of the model 
+
+# What is the Entity
 Entity is the description of the interface between a design and its external environment.
  ![2](https://user-images.githubusercontent.com/13907836/40758204-0bac829a-6441-11e8-9df4-c8ad028b2f27.png)     
 
 In this case, the Entity is **Switch 0(input), Switch 1(input), LED 0(output) , LED 1(output)**. Also, the Entity is what type of ports they will be ( input , output , inout , etc )
+## Format of Entity Declaration: 
+```vhdl
+entity entity_name is
+ port(signal_name(s): mode signal_type;
+      :
+      signal_name(s): mode signal_type);
+end entity entity_name; 
+```
+# What is the Architecture
+An architecture is a description of the inner design operation and it must be assigned to an entity. **The architecture can be assigned to one entity only but one entity may be assigned to a number of architectures.** The architecture basically describes how/what is the circuit going to behave. 
+
+![3](https://user-images.githubusercontent.com/13907836/40758495-775b9534-6442-11e8-847d-84f12fd0fbfb.png)
+
+In this case, the Architecture is **Circuit X**
