@@ -19,3 +19,10 @@ begin
    . . .
 end process;
 ```
+The sensitivity-list is a list of signals to which the process responds
+
+### Sequential signal assignment statement
+The simplest sequential statement is a sequential signal assignment statement. The simplified syntax is
+``` vhdl
+   sig <= value-expression;
+```
