@@ -91,3 +91,16 @@ begin
   end process;
 end if-arch;
 ```
+### Case Statement
+``` vhdl
+case sel is
+   when choice_1 =>
+      sequential statements;
+   when choice_2 =>
+      sequential statements;
+   .  .  .
+   when others =>
+      sequential statements;
+end statements;
+```
+A case statement uses the sel signal to select a set of sequential statements for execution.
