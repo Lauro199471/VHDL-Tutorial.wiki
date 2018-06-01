@@ -126,10 +126,10 @@ library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 
 entity and_gate_3inputs is
-    Port ( a : in  STD_LOGIC;
-           b : in  STD_LOGIC;
-           c : in  STD_LOGIC;
-           o : out  STD_LOGIC
+    Port ( A : in   STD_LOGIC;
+           B : in   STD_LOGIC;
+           C : in   STD_LOGIC;
+           O : out  STD_LOGIC
          );
 end and_gate_3inputs;
 
@@ -138,16 +138,16 @@ architecture Behavioral of and_gate_3inputs is
 begin
    and_gate_1: entity work.and_gate 
      PORT MAP(
-      a => a,
-      b => b,
-      o => tmp
+      in1 => a,
+      in2 => b,
+      ou1 => tmp
       );
    
    and_gate_2: entity work.and_gate
      Port map( 
-      a => tmp,
-      b => c,
-      o => o
+      in1 => tmp,
+      in1 => c,
+      ou1 => O
       );
 end Behavioral;
 ```
