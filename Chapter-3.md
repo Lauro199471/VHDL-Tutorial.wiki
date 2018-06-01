@@ -6,5 +6,5 @@ new data types.
 ```vhdl
 library ieee;
    use ieee.std-logic-1164.all;
-   use ieee.numric-std.all;  -- i n v o k e numeric-std package
+   use ieee.numric-std.all;  -- invoke numeric-std package
 ```
