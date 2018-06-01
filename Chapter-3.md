@@ -71,3 +71,23 @@ begin
    end if;
 end;
 ```
+#### Priority encoder using an if statement 
+``` vhdl
+architecture if_arch of prio_encoder
+begin
+  process(r)
+  begin
+     if ( r ( 4 ) = ' 1 ' ) then
+        pcode <= " 100 " ;
+     elsif (r(3)='l')then
+        pcode <= " 011 ";
+     elsif (r(2)='l')then
+        pcode <= " 010 " ;
+     elsif (r(l)='l' ) then
+        pcode <= " 001 " ;
+     else
+        pcode <= " 000 " ;
+     end if;
+  end process;
+end if-arch;
+```
