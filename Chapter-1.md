@@ -166,3 +166,7 @@ begin
      port map(in1 => C , in2 => tmp , out1 => O);
 end Behavioral;
 ```
+#### Vivado
+To set the library name in Vivado you can just change by going the sources file and left click and goto **Source File properties** and change the Library tab.
+
+![1](https://user-images.githubusercontent.com/13907836/40859043-3f51d24e-6595-11e8-8c4b-f4ba2ea8248d.png)
