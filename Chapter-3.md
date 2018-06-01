@@ -44,3 +44,18 @@ process(a,b)
       c <= a or b;
    end process;
 ```
+## If and Case Statements
+If and case statements are two other commonly used sequential statements.
+### If Statement
+``` vhdl
+if boolean-expr-1 then
+   sequential-statements;
+elsif boolean-expr-2 then
+   sequential-statements;
+elsif boolean-expr-3 then
+   sequential-statements;
+. . .
+else
+   sequential-statements;
+end i f ;
+```
