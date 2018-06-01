@@ -141,13 +141,13 @@ begin
       a => a,
       b => b,
       o => tmp
-     );
+      );
    
    and_gate_2: entity work.and_gate
-    Port map( 
-			  a => tmp,
-           b => c,
-           o => o);
-	
+     Port map( 
+      a => tmp,
+      b => c,
+      o => o
+      );
 end Behavioral;
 ```
