@@ -67,7 +67,7 @@ A signal in a digital circuit frequently contains multiple bits. The std-logic-v
 a : in std-logic-vector ( 7 downto 0 );
 ```
 
-## Logical operators
+# Logical operators
 Several logical operators, including not, and, or, and xor, are defined over the **std-logic-vector** and **std-logic** data type
 
 ## Signal
@@ -92,62 +92,77 @@ The main description, encompassed between **begin** and **end**, contains three 
 ```vhdl
  eq <= pO or pl;
 ```
-## STRUCTURAL DESCRIPTION
+# STRUCTURAL DESCRIPTION
 VHDL provides a mechanism, known as component instantiation, to perform this task. This type of code is called
 structural description.
+![untitled diagram](https://user-images.githubusercontent.com/13907836/40824931-ce4306dc-652a-11e8-8867-ee01fc3d5f0c.png)
+
+That is the structure how a library and making your own library's and packages.
+
 ### Example
 simple circuit 
 
 ![2](https://user-images.githubusercontent.com/13907836/40811023-85779fee-64e4-11e8-853b-734efd8871d0.png)
 
-#### And_gate.vhdl
+#### And_gate.vhd
 ```vhdl
 library ieee;
 use ieee.std_logic_1164.all;
 
-entity And_gate is
+entity and_gate is
   port (
+   -- Inputs
    in1 : in  std_logic;
    in2 : in  std_logic;
-          
-   ou1 : out std_logic
+   -- Outputs
+   out1 : out std_logic
   );
-end And_gate;
+end and_gate;
 
-architecture Circuit of And_gate is
+architecture Circuit of and_gate is
 begin
-   ou1 <= in1 and in2;
+   out1 <= in1 and in2;
 end Circuit;
 ```
 
-#### Top_And_gate.vhdl
+#### My_Package.vhd
 ```vhdl
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
 
-entity and_gate_3inputs is
-    Port ( A : in   STD_LOGIC;
-           B : in   STD_LOGIC;
-           C : in   STD_LOGIC;
-           O : out  STD_LOGIC
-         );
-end and_gate_3inputs;
+package my_package is
+   component and_gate
+      port (
+         in1 : in  std_logic;
+         in2 : in  std_logic;
+         out1 : out std_logic
+      );
+   end component;
+end package my_package;
+```
 
-architecture Behavioral of and_gate_3inputs is
-   signal tmp : std_logic;
+#### top_and_gate.vhd
+```vhdl
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+library my_library;
+use my_library.my_package.all;
+
+entity top_and_gates is
+    Port ( A : in  STD_LOGIC;
+           C : in  STD_LOGIC;
+           B : in  STD_LOGIC;
+           O : out STD_LOGIC;
+end top_and_gates;
+
+architecture Behavioral of top_and_gates is
+   signal tmp : std_logic; 
 begin
-   and_gate_1: entity work.and_gate 
-     PORT MAP(
-      in1 => a,
-      in2 => b,
-      ou1 => tmp
-      );
-   
-   and_gate_2: entity work.and_gate
-     Port map( 
-      in1 => tmp,
-      in1 => c,
-      ou1 => O
-      );
+  and_1 : entity my_library.and_gate(Circuit) 
+     port map(in1 => A , in2 => B , out1 => tmp);
+    
+  and_2 : entity my_library.and_gate(Circuit)
+     port map(in1 => C , in2 => tmp , out1 => O);
 end Behavioral;
 ```
