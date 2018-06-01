@@ -8,3 +8,6 @@ library ieee;
    use ieee.std-logic-1164.all;
    use ieee.numric-std.all;  -- invoke numeric-std package
 ```
+## Modeling with a Process
+### Process
+VHDL contains a number of sequential statements, which are executed in sequence. Since their behavior is different from that of a normal concurrent circuit model, these statements are encapsulated inside a **process**.
