@@ -1,4 +1,8 @@
 # Welcome to the VHDL-Tutorial wiki!
+by Lauro Cabral
+
+![vivado_logo](https://user-images.githubusercontent.com/13907836/40860169-455601d4-6599-11e8-9e64-39913aeb6a50.jpg)
+![maxresdefault](https://user-images.githubusercontent.com/13907836/40860170-456f191c-6599-11e8-9de3-d3df05b6322f.jpg)
 
 To Install Vivado please go to website: 
 
