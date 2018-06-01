@@ -26,3 +26,21 @@ The simplest sequential statement is a sequential signal assignment statement. T
 ``` vhdl
    sig <= value-expression;
 ```
+**The statement must be encapsulated inside a process.**
+When a signal is assigned multiple times inside a process, only
+the last assignment takes effect
+#### Example 
+``` vhdl
+process(a,b)
+   begin
+      c < = a and b;
+      c <= a or b;
+   end process;
+```
+is the same as
+``` vhdl
+process(a,b)
+   begin
+      c <= a or b;
+   end process;
+```
