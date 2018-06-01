@@ -57,5 +57,17 @@ elsif boolean-expr-3 then
 . . .
 else
    sequential-statements;
-end i f ;
+end if;
+```
+```vhdl
+process(a,b,c,m,n)
+begin
+   if m = n then
+      r <= a + b + c ;
+   elsif m > 0 then
+      r <= a - b ;
+   else
+      r <= c + 1 ;
+   end if;
+end;
 ```
