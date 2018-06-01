@@ -11,3 +11,11 @@ library ieee;
 ## Modeling with a Process
 ### Process
 VHDL contains a number of sequential statements, which are executed in sequence. Since their behavior is different from that of a normal concurrent circuit model, these statements are encapsulated inside a **process**.
+```vhdl
+process(sensitivity-list)
+begin
+   sequential statement;
+   sequential statement;
+   . . .
+end process;
+```
