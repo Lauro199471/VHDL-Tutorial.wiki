@@ -103,4 +103,17 @@ case sel is
       sequential statements;
 end statements;
 ```
-A case statement uses the sel signal to select a set of sequential statements for execution.
+A case statement uses the **sel** signal to select a set of sequential statements for execution.
+```vhdl
+process(a,b,c,sel)
+begin
+   case sel is
+      when "o0" =>
+          r <= a + b + c;
+      when "10" =>
+          r <= a - b;
+      when others =>
+          r <= c + 1;
+      end case;
+end;
+```
