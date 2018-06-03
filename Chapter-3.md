@@ -108,7 +108,7 @@ A case statement uses the **sel** signal to select a set of sequential statement
 process(a,b,c,sel)
 begin
    case sel is
-      when "o0" =>
+      when "00" =>
           r <= a + b + c;
       when "10" =>
           r <= a - b;
