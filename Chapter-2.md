@@ -68,3 +68,5 @@ end;
  ```
 #### Waveforms
 ![screenshot at 2018-06-01 12-38-37](https://user-images.githubusercontent.com/13907836/40860043-bb11a73a-6598-11e8-98a4-139126c4fbcd.png)
+
+# Look at Example Project 1 for the complete code and Vivado project
