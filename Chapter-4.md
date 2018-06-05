@@ -3,3 +3,11 @@ Processes (in VHDL) and Always Blocks (in Verilog) are fundamental and they need
 
     1. To define a block of COMBINATIONAL logic
     2. To define a block of SEQUENTIAL logic
+## Combinational Logic
+Combinational (or combinatorial) logic is logic that does not require a clock to operate
+![comb4](https://user-images.githubusercontent.com/13907836/40991240-f65f6a2c-68a7-11e8-8d97-aa04476fcb18.gif)
+## Sequential Logic
+Sequential logic is logic that does require a clock to operate
+
+![seq4](https://user-images.githubusercontent.com/13907836/40991260-104c6c6e-68a8-11e8-90f2-34e62720d7a4.gif)
+
