@@ -56,3 +56,5 @@ always @ (posedge i_clock)
     and_gate <= input_1 & input_2;
   end
 ```
+The value of and_gate will only be updated on the clock edges! In this case we used the keyword **rising_edge** for the VHDL example or the equivalent posedge for the Verilog Example which means when the clock goes from a 0 to a 1.
+_**Sequential logic is what the majority of your FPGA design will be constructed with**_
