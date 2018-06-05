@@ -11,3 +11,4 @@ Sequential logic is logic that does require a clock to operate
 
 ![seq4](https://user-images.githubusercontent.com/13907836/40991260-104c6c6e-68a8-11e8-90f2-34e62720d7a4.gif)
 
+## Combinational process in VHDL 
