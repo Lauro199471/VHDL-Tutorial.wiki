@@ -12,3 +12,16 @@ Sequential logic is logic that does require a clock to operate
 ![seq4](https://user-images.githubusercontent.com/13907836/40991260-104c6c6e-68a8-11e8-90f2-34e62720d7a4.gif)
 
 ## Combinational process in VHDL 
+```vhdl
+process (input_1, input_2)
+begin
+    and_gate <= input_1 and input_2;
+end process;
+```
+## Combinational Always Block in Verilog:
+```verilog
+always @ (input_1 or input_2)
+  begin
+    and_gate = input_1 & input_2;
+end
+```
