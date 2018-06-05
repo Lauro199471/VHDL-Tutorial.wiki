@@ -17,3 +17,8 @@ Then do the following command:
 `$ sudo chmod 777 /home/Xilinx`
 
 `$ sudo ln -s /home/Xilinx /opt/Xilinx`
+
+Notes: 
+
+High impedence = no current ( no current sinking/sourcing)
+Std_logic: covers realistic forms of values
