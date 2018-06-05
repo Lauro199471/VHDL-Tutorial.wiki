@@ -71,7 +71,7 @@ a : in std-logic-vector ( 7 downto 0 );
 Several logical operators, including not, and, or, and xor, are defined over the **std-logic-vector** and **std-logic** data type
 
 ## Signal
-(in verilog they are called Wires)The architecture body may include an optional declaration section, which specifies constants, internal signals, and so on.
+(in verilog they are called Wires)The architecture body may include an optional declaration section, which specifies constants, internal signals, and so on. All signals that are used by the architecture must be defined between the “is” and the “begin” keywords.
 ```vhdl
 architecture architecture_name of entity_name is
     signal pO, pl : std-logic;
