@@ -42,15 +42,17 @@ In the both the VHDL and Verilog code above, **input_1** and **input_2** are in 
 
 ## Sequential process in VHDL 
 ```vhdl
-process (input_1, input_2)
+process (i_clock)
 begin
+  if rising_edge(i_clock) then
     and_gate <= input_1 and input_2;
+  end if;
 end process;
 ```
 ## Sequential Always Block in Verilog:
 ```verilog
-always @ (input_1 or input_2)
+always @ (posedge i_clock)
   begin
-    and_gate = input_1 & input_2;
-end
+    and_gate <= input_1 & input_2;
+  end
 ```
