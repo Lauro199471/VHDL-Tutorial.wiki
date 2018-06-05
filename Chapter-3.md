@@ -18,6 +18,12 @@ begin
     and_gate <= input_1 and input_2;
 end process;
 ```
+
+or 
+
+```vhdl
+and_gate <= input_1 and input_2;
+```
 ## Combinational Always Block in Verilog:
 ```verilog
 always @ (input_1 or input_2)
@@ -26,4 +32,25 @@ always @ (input_1 or input_2)
 end
 ```
 
+or
+
+```verilog
+assign and_gate = input_1 & input_2;
+```
+
 In the both the VHDL and Verilog code above, **input_1** and **input_2** are in what is called a **sensitivity list**. The sensitivity list is a list of all of the signals that will cause the Process/Always Block to execute. In the example above, a change on either input_1 or input_2 will cause the Process/Always Block to execute. This process/always block takes the two inputs, perform an "and" operation on them, and stores the result in the signal and_gate.
+
+## Sequential process in VHDL 
+```vhdl
+process (input_1, input_2)
+begin
+    and_gate <= input_1 and input_2;
+end process;
+```
+## Sequential Always Block in Verilog:
+```verilog
+always @ (input_1 or input_2)
+  begin
+    and_gate = input_1 & input_2;
+end
+```
