@@ -1,3 +1,5 @@
 # Example Project 1 : LED Blinker
 Design HDL code that will blink an LED at a specified frequency of 250ms(4 Hz), 500ms(2 Hz), 1000ms(1 Hz), or 2000ms(1/2 Hz). For each of the blink frequencies, the LED will be set to 50% duty cycle (it will be on half the time). The LED frequency will be chosen via two switches which are inputs to the FPGA. There is an additional switch called LED_EN that needs to be ‘1’ to turn on the LED. The FPGA will be driven by a 50 MHz oscillator( basically the CLK is 50 MHz = 20ns).
+![untitled diagram](https://user-images.githubusercontent.com/13907836/41018056-ccb965dc-690c-11e8-97e3-a290c00382bf.png)
+
 ## Part 1: Design of VHDL
