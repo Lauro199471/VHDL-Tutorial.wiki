@@ -15,4 +15,5 @@ begin
 end COND;
 ```
 4. _**Variables**_ are assigned using the `:=` assignment symbol. _**Signals**_ are assigned using the `<=` assignment symbol.
-5._**Variables**_ that are assigned immediately take the value of the assignment. Signals depend on if it's combinational or _**sequential**_ code to know when the signal takes the value of the assignment.
+
+5._**Variables**_ that are assigned immediately take the value of the assignment. _**Signals**_ depend on if it's combinational or sequential code to know when the signal takes the value of the assignment.
