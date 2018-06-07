@@ -8,3 +8,9 @@ VAR_CASE : process (i_clk)
 begin
 end process;
 ```
+```vhdl
+architecture COND of TRI_STATE is
+  signal TRI_BIT: std_logic;
+begin
+end COND;
+```
