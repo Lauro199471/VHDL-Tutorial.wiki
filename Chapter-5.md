@@ -1,3 +1,10 @@
 # Signals vs Variables
 1. _**Variables**_ can only be used inside processes, _**Signals**_ can be used inside or outside processes.
 2. Any _**Variable**_ that is created in one process cannot be used in another process, _**Signals**_ can be used in multiple processes though they can only be assigned in a single process.
+3. Variables need to be defined after the keyword process but before the keyword begin. Signals are defined in the architecture before the begin statement.
+```vhdl
+VAR_CASE : process (i_clk)
+  variable Height: integer := 8;
+begin
+end process;
+```
