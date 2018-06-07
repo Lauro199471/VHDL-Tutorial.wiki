@@ -14,3 +14,4 @@ architecture COND of TRI_STATE is
 begin
 end COND;
 ```
+4. _**Variables**_ are assigned using the `:=` assignment symbol. _**Signals**_ are assigned using the `<=` assignment symbol.
