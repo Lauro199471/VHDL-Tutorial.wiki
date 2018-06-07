@@ -8,3 +8,7 @@ Design HDL code that will blink an LED at a specified frequency of 250ms(4 Hz), 
 ![led_blink_block_diagram](https://user-images.githubusercontent.com/13907836/41019565-0289f346-6914-11e8-9954-232a1160c9d7.png)
 
 ## Part 1: Design of VHDL
+
+
+## Test-Bench Results
+![screenshot at 2018-06-06 21-22-07](https://user-images.githubusercontent.com/13907836/41078151-cfaa231c-69cf-11e8-801e-c523c82f0dc6.png)
