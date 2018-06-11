@@ -10,3 +10,31 @@ for the natural data type, which is a subtype of integer containing zero and pos
 integers. We usually prefer to have more control in synthesis and define the exact number
 of bits and format.The IEEE numeric-std package is developed
 for this purpose.
+
+# Combinational Logic
+``` when```  statement is priority logic  
+``` vhdl
+b <= "1000" when a = "00" else 
+     "0100" when a = "01" else 
+     "0010" when a = "10" else 
+     "0001" when a = "11";
+
+```
+``` with```  statement is concurrent logic  
+```vhdl
+architecture behave of ex_select is
+ 
+  signal r_Index   : integer := 2;
+  signal w_One_Hot : std_logic_vector(3 downto 0);
+   
+begin
+ 
+  with r_Index select
+    w_One_Hot <= "0000" when 0,
+                 "0001" when 1,
+                 "0010" when 2,
+                 "0100" when 3,
+                 "1000" when 4,
+                 "0000" when others; -- default value
+end behave;
+```
