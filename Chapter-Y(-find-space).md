@@ -42,3 +42,20 @@ end behave;
 ``` '1' ``` - binary one
 
 ``` '0' ``` - binary zero
+
+
+``` vhdl
+
+1)Using the keyword "array".  
+
+--first example
+type array_type1 is array (0 to 3) of integer; --first define the type of array.
+signal array_name1 : array_type1;  --array_name1 is a 4 element array of integers.
+
+--second example
+--first define the type of array.
+type array_type2 is array (0 to 3) of std_logic_vector(11 downto 0); 
+--array_name2 is a 4 element array of 12-bit vectors.
+signal array_name2 : array_type2;   
+
+```
