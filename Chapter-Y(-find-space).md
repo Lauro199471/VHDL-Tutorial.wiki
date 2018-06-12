@@ -59,3 +59,5 @@ type array_type2 is array (0 to 3) of std_logic_vector(11 downto 0);
 signal array_name2 : array_type2;   
 
 ```
+
+![vector-addressing-1024x537](https://user-images.githubusercontent.com/13907836/41318324-d56665aa-6e4c-11e8-8552-fd6d4a983dce.png)
