@@ -38,3 +38,6 @@ begin
                  "0000" when others; -- default value
 end behave;
 ```
+
+``` vhdl '1' ``` - binary one
+``` vhdl '0' ``` - binary zero
