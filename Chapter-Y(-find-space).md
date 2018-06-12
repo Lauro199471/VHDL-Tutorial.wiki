@@ -39,5 +39,6 @@ begin
 end behave;
 ```
 
-``` vhdl '1' ``` - binary one
-``` vhdl '0' ``` - binary zero
+``` '1' ``` - binary one
+
+``` '0' ``` - binary zero
