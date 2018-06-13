@@ -61,3 +61,8 @@ signal array_name2 : array_type2;
 ```
 
 ![vector-addressing-1024x537](https://user-images.githubusercontent.com/13907836/41318324-d56665aa-6e4c-11e8-8552-fd6d4a983dce.png)
+
+
+# Same Thing
+![screenshot at 2018-06-12 21-29-24](https://user-images.githubusercontent.com/13907836/41330345-c9cb504e-6e87-11e8-837a-5e73cdb6bc72.png)
+![screenshot at 2018-06-12 21-29-35](https://user-images.githubusercontent.com/13907836/41330361-db9c36d0-6e87-11e8-95ca-918ae52e7f70.png)
